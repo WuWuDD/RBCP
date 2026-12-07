@@ -1,2 +1,5 @@
-# RBCBT-paper
-Extended version of Reasoning by Code Back-Translation, with the technical appendix.
+# Reasoning by Code Back-Translation
+
+[**Read the extended version (PDF)**](extended.pdf)
+
+The extended version includes the paper and its technical appendix.
